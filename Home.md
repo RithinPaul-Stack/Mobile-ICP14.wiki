@@ -21,14 +21,39 @@ Add calendar view to one of the Activities in existing projects Display current 
 
 # Source code:
 
-![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/1.png)
+##  Create Event Method:
 
 ![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/1.png)
 
-![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/1.png)
+## Calender text update
 
-![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/1.png)
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/2.png)
 
-![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/1.png)
+## Calendar Layout changes
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/3.png)
+
+## Views
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/4.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/5.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/6.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/7.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/8.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/9.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/10.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/11.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/12.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile-ICP14/blob/main/Screen/13.png)
+
 
 
